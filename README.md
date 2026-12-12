@@ -1,8 +1,10 @@
 <div align="center">
 
-  ![Typing](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&lines=EEE+undergrad+who+wandered+into+compilers;Contributing+to+LLVM+%2F+MLIR;Identifies+identifiers+%28pun+intended%29;Coimbatore+%C2%B7+Fedora)
+  ![Typing](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&lines=Compiler+engineer+%C2%B7+LLVM+%2F+MLIR;NVPTX+%C2%B7+AMDGPU+GlobalISel+%C2%B7+MLIR+SCF;37+merged+PRs+in+llvm-project;Identifies+identifiers+%28pun+intended%29;Coimbatore+%C2%B7+Fedora)
 
 <p align="center">
+  <a href="https://starone01.me/opensource">llvm work</a> ·
+  <a href="https://github.com/llvm/llvm-project/pulls?q=is%3Apr+author%3AStarOne01">my PRs</a> ·
   <a href="https://starone01.me">starone01.me</a> ·
   <a href="https://www.linkedin.com/in/StarOne01/">linkedin</a> ·
   <a href="https://x.com/iamstarone01">x @iamstarone01</a> ·
@@ -29,9 +31,11 @@ func.func @starone01(%idea: !prod.prototype) -> !prod.shipped {
 
 ### about
 
-I'm Prashanth, **StarOne01**. Final-year EEE student who got curious about where hardware meets software and fell into the compilers hole. Compilers, inference, and the systems around AI.
+I'm Prashanth, **StarOne01**. Final-year EEE student who got curious about where hardware meets software and fell into the compilers hole.
 
-Started coding on a phone with Termux. Since then I've helped build a clinical AI system, built a film recommendation engine (not collaborative filtering!), played with embeddings and multilingual LLM work, and started sending patches to LLVM / MLIR. The maintainers have been nice about it.
+I have 37 merged PRs in llvm-project (NVPTX, X86, MLIR SCF and Vector, Clang, libc docs) and LLVM commit access, with AMDGPU GlobalISel patches in review. The full list is at [starone01.me/opensource](https://starone01.me/opensource). The maintainers have been nice about it.
+
+Started coding on a phone with Termux. Since then I've helped build a clinical AI system, built a film recommendation engine (not collaborative filtering!), and played with embeddings and multilingual LLM work.
 
 ### stack
 
@@ -43,7 +47,7 @@ Started coding on a phone with Termux. Since then I've helped build a clinical A
 
 ```
 Languages  →  Go · Python · C++ · TS / Next.js
-Systems    →  LLVM · MLIR · Compilers · Local Inference · CUDA (learning)
+Systems    →  LLVM · MLIR · NVPTX · GlobalISel · Local Inference · CUDA (learning)
 ML / AI    →  SFT / QLoRA · ASR · Embeddings · RAG
 Infra      →  AWS · GCP · Postgres · Qdrant · Fedora
 ```
@@ -52,9 +56,9 @@ Infra      →  AWS · GCP · Postgres · Qdrant · Fedora
 
 ### currently
 
-- writing a toy compiler's lexer from scratch. It handles `def` and `extern`, and has comments because nobody asked for them
-- learning MLIR dialects + passes, building on x86 + Sema work
-- poking at local LLM inference, Ollama internals
+- AMDGPU GlobalISel: VGPR rebanking for divergent phis and a NaN-safe fmed3 combine (in review)
+- NVPTX and MLIR SCF / Vector fixes, plus reviewing other contributors' MLIR patches
+- working through Cornell CS 6120 (advanced compilers), with Ollama internals on the side
 
 ---
 
@@ -62,5 +66,4 @@ Infra      →  AWS · GCP · Postgres · Qdrant · Fedora
   <p>Coimbatore, India </p>
   <br/>
   <sub><a href="https://starone01.me">starone01.me</a> · <a href="https://www.linkedin.com/in/StarOne01/">linkedin</a> · <a href="https://x.com/iamstarone01">x</a> · <a href="mailto:ping@starone01.me">ping@starone01.me</a></sub>
-
 </div>
