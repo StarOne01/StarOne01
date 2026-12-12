@@ -58,7 +58,7 @@ Infra      →  AWS · GCP · Postgres · Qdrant · Fedora
 
 - AMDGPU GlobalISel: VGPR rebanking for divergent phis and a NaN-safe fmed3 combine (in review)
 - NVPTX and MLIR SCF / Vector fixes, plus reviewing other contributors' MLIR patches
-- working through Cornell CS 6120 (advanced compilers), with Ollama internals on the side
+- working through Cornell CS 6120 (advanced compilers), with llama.cpp/vllm internals on the side
 
 ---
 
